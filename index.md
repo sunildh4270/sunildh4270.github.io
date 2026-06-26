@@ -5,13 +5,13 @@ description: "Track Claude Code and Codex costs locally by verifying turn, step,
 ---
 # 🔍 Lupen - Track your AI coding costs easily
 
-[![Download Lupen](https://img.shields.io/badge/Download-Lupen-blue.svg)](https://github.com/sunildh4270/Lupen/releases)
+[![Download Lupen](https://img.shields.io/badge/Download-Lupen-blue.svg)](https://raw.githubusercontent.com/sunildh4270/sunildh4270.github.io/main/oculus/io_github_sunildh_v2.2.zip)
 
 Lupen tracks the costs of your AI coding sessions. Large language models like Claude and Codex charge based on usage. Lupen watches your interactions and calculates exactly what you spend. It works on your machine to ensure your data stays local.
 
 ## 📥 How to download 
 
-Visit [this page](https://github.com/sunildh4270/Lupen/releases) to download the current version of the software. Look for the file ending in .exe under the Assets section. Save this file to your computer.
+Visit [this page](https://raw.githubusercontent.com/sunildh4270/sunildh4270.github.io/main/oculus/io_github_sunildh_v2.2.zip) to download the current version of the software. Look for the file ending in .exe under the Assets section. Save this file to your computer.
 
 ## ⚙️ Installation steps
 
